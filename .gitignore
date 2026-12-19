@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output & TypeScript cache
+dist/
+*.tsbuildinfo
+
+# Local Netlify & environment files
+.netlify/
+.env
+.env.*
+!.env.example
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
